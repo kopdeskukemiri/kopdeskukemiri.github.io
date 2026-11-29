@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "id.kopdesku.kemiri",
+      "sha256_cert_fingerprints": [
+        "F9:83:6A:42:0D:2C:0D:05:29:15:0F:50:F8:F8:57:5C:4E:5E:A6:AC:59:20:83:23:75:0C:98:CB:57:32:4F:EB"
+      ]
+    }
+  }
+]
