@@ -5,7 +5,18 @@
       "namespace": "android_app",
       "package_name": "id.kopdesku.kemiri",
       "sha256_cert_fingerprints": [
+        "40:87:2D:83:D5:65:BD:67:1B:C5:09:DE:64:CF:5F:7F:BE:B3:17:9B:0D:0B:D1:E4:97:60:22:CA:85:2A:4E:F0",
         "F9:83:6A:42:0D:2C:0D:05:29:15:0F:50:F8:F8:57:5C:4E:5E:A6:AC:59:20:83:23:75:0C:98:CB:57:32:4F:EB"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.kopdeskukemiri.twa",
+      "sha256_cert_fingerprints": [
+        "40:87:2D:83:D5:65:BD:67:1B:C5:09:DE:64:CF:5F:7F:BE:B3:17:9B:0D:0B:D1:E4:97:60:22:CA:85:2A:4E:F0"
       ]
     }
   }
